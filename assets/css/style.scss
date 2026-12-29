@@ -1,0 +1,75 @@
+---
+---
+
+// Le due righe qui sopra servono a Jekyll per compilare il file. Va caricato in assets/css/style.scss.
+// Il tema arriva da _config.yml; i colori sono quelli di AnimatoRig (animatorig/web/style.css).
+@import "{{ site.theme }}";
+
+:root {
+  --fondo: #111820;
+  --riquadro: rgba(22, 30, 40, .94);
+  --testo: #eaf2fa;
+  --spento: #a9bccb;
+  --accento: #94ddd4;
+  --giallo: #ffe374;
+  --bordo: #526679;
+  color-scheme: dark;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--fondo) url("../../sfondo.png") center top / cover no-repeat fixed;
+  color: var(--testo);
+}
+
+.markdown-body {
+  margin-top: 4rem;
+  margin-bottom: 4rem;
+  padding: 2rem 2.25rem;
+  border: 1px solid var(--bordo);
+  border-radius: 14px;
+  background: var(--riquadro);
+  box-shadow: 0 16px 50px rgba(0, 0, 0, .5);
+  color: var(--testo);
+}
+
+.markdown-body h1,
+.markdown-body h2 { border-bottom: 0; color: var(--testo); }
+.markdown-body h1 { margin-bottom: 1.2rem; }
+.markdown-body h2 { margin-bottom: .3rem; clear: both; color: var(--accento); }
+.markdown-body h3 { margin: 1.6rem 0 .4rem; font-size: 1rem; color: var(--giallo); }
+.markdown-body hr { height: 1px; background-color: var(--bordo); clear: both; }
+.markdown-body p,
+.markdown-body li,
+.markdown-body strong { color: var(--testo); }
+.markdown-body a { color: var(--accento); }
+.markdown-body a:focus-visible { outline: 3px solid var(--giallo); outline-offset: 3px; }
+
+.markdown-body .occhiello { font-size: 1.2rem; line-height: 1.5; }
+.markdown-body .rimandi { margin-top: 1rem; font-weight: 600; }
+.markdown-body .rimandi .separatore,
+.markdown-body .lingue { color: var(--spento); font-weight: 400; }
+.markdown-body .lingue { clear: both; font-size: 1.05rem; line-height: 2; }
+
+.markdown-body .avvertenza {
+  padding: .7rem .95rem;
+  border-left: 3px solid var(--giallo);
+  background: #25313e;
+}
+
+.logo-vis-k {
+  float: left;
+  width: 76px;
+  height: auto;
+  margin: .2rem 1.1rem .6rem 0;
+}
+.markdown-body p:has(> a > .logo-vis-k) { margin: 0; }
+
+.markdown-body .schermata {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 1rem 0 .8rem;
+  border: 1px solid var(--bordo);
+  border-radius: 10px;
+}
