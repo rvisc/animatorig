@@ -1,0 +1,5 @@
+# Pagina pubblica di AnimatoRig: https://rvisc.github.io/animatorig/
+# Il titolo uguale a quello del README evita una seconda intestazione del tema Primer.
+title: AnimatoRig
+description: Dalla descrizione al modello 3D animato
+theme: jekyll-theme-primer
